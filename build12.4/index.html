@@ -481,7 +481,7 @@ if (missingReadings.length > 0) {
           diagnostics.appendChild(line);
         }
         const notice = document.createElement("p"); notice.className = "validation-note";
-        notice.textContent = "External reference comparison: NOT PERFORMED. Absolute enthalpy comparisons require matching reference states. Passing these internal checks does not establish model accuracy, equipment suitability, compressor efficiency or physically realistic operating conditions.";
+        notice.textContent = "External reference testing: Selected R290 and R600a test cases have been manually compared against NIST reference data with close agreement. Individual calculations are not automatically compared against external reference data. Internal checks and selected reference tests do not constitute engineering certification.";        diagnostics.appendChild(notice);
         diagnostics.appendChild(notice);
         if (estimatedReadings.length) {
           const estimate = document.createElement("p"); estimate.className = "validation-note";
